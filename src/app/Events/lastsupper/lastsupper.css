@@ -1,0 +1,119 @@
+/* ===== MAIN ===== */
+.last-supper {
+  background: #020617;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===== HERO BACKGROUND ===== */
+.hero-bg {
+  height: 70vh;
+
+  background: 
+    linear-gradient(rgba(2,6,23,0.7), rgba(2,6,23,0.9)),
+    url('/lastsupper.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  padding: 20px;
+}
+
+/* HERO TEXT */
+.hero-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+
+  background: linear-gradient(135deg, #ffdd57, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-overlay p {
+  font-style: italic;
+  opacity: 0.85;
+  font-size: 1.1rem;
+}
+
+/* ===== CONTENT ===== */
+.supper-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+/* BLOCKS */
+.supper-block {
+  margin-bottom: 40px;
+  padding: 25px;
+
+  border-left: 3px solid rgba(255,255,255,0.2);
+  transition: 0.3s ease;
+
+  border-radius: 6px;
+}
+
+/* HOVER EFFECT */
+.supper-block:hover {
+  border-left: 3px solid #ffdd57;
+  background: rgba(255,255,255,0.05);
+  transform: translateX(5px);
+}
+
+/* SPECIAL HIGHLIGHT */
+.supper-block.highlight {
+  background: rgba(255, 0, 0, 0.05);
+  border-left: 3px solid #ff4d4d;
+}
+
+/* HEADINGS */
+.supper-block h2 {
+  margin-bottom: 10px;
+  color: #ffdd57;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .hero-overlay h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-overlay p {
+    font-size: 1rem;
+  }
+
+  .supper-content {
+    padding: 40px 15px;
+  }
+
+  .supper-block {
+    padding: 18px;
+  }
+}
+
+.back-nav {
+  padding: 20px;
+}
+
+.back-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: #ffdd57;
+  border: 1px solid #ffdd57;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.back-btn:hover {
+  background: #ffdd57;
+  color: #020617;
+}

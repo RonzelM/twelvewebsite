@@ -1,0 +1,76 @@
+<app-nav></app-nav>
+
+<div class="login-container">
+
+  <div class="login-card">
+
+    <!-- Toggle Buttons -->
+    <div class="toggle-buttons">
+      <button type="button" (click)="switchMode(true)" [class.active]="isLogin">
+        Login
+      </button>
+      <button type="button" (click)="switchMode(false)" [class.active]="!isLogin">
+        Sign Up
+      </button>
+    </div>
+
+    <!-- Title -->
+    <h2>{{ isLogin ? 'Welcome Back' : 'Create Account' }}</h2>
+    <p>
+      {{ isLogin ? 'Sign in to continue your journey.' : 'Join and start your journey.' }}
+    </p>
+
+    <!-- 🔴 Error Message -->
+    <div *ngIf="errorMessage" class="error-message">
+      {{ errorMessage }}
+    </div>
+
+    <!-- Form -->
+    <form (ngSubmit)="isLogin ? onLogin() : onSignUp()" #loginForm="ngForm">
+
+      <!-- Name (Sign Up only) -->
+      <div class="input-group" *ngIf="!isLogin">
+        <label>Full Name</label>
+        <input
+          type="text"
+          [(ngModel)]="name"
+          name="name"
+          placeholder="Enter your name"
+          required
+        />
+      </div>
+
+      <!-- Email -->
+      <div class="input-group">
+        <label>Email</label>
+        <input
+          type="email"
+          [(ngModel)]="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        />
+      </div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <label>Password</label>
+        <input
+          type="password"
+          [(ngModel)]="password"
+          name="password"
+          placeholder="Enter your password"
+          required
+        />
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="login-btn">
+        {{ isLogin ? 'Login' : 'Sign Up' }}
+      </button>
+
+    </form>
+
+  </div>
+
+</div>

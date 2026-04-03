@@ -1,0 +1,127 @@
+<header>
+  <div class="header-content">
+    <h1>Peter</h1>
+    <p>Leader of the Apostles & Rock of the Church</p>
+  </div>
+</header>
+
+<nav>
+  <a routerLink="/home">🏠 Home</a>
+  <a routerLink="/home" fragment="disciples">👥 Back to Disciples</a>
+</nav>
+
+<section class="disciple-page">
+
+  <div class="disciple-card">
+    
+    <!-- Clickable Image -->
+    <img 
+      src="/Peter.jpg" 
+      alt="peter" 
+      class="clickable-image"
+      (click)="openLightbox('/peter.jpg')">
+
+    <div class="disciple-content">
+
+      <!-- Overview -->
+      <div class="event">
+        <h2>📌 Overview</h2>
+        <p>
+          Peter, originally named Simon, was one of the twelve apostles of Jesus Christ and is often regarded as the leader among them. 
+          He was bold, passionate, and deeply devoted to Jesus, playing a major role in the early Church.
+        </p>
+      </div>
+
+      <!-- Early Life -->
+      <div class="event">
+        <h2>👶 Early Life</h2>
+        <p>
+          Peter was a fisherman from Bethsaida who later lived in Capernaum. 
+          He worked alongside his brother Andrew before being called by Jesus.
+        </p>
+      </div>
+
+      <!-- Calling -->
+      <div class="event">
+        <h2>📖 Calling by Jesus</h2>
+        <p>
+          Jesus called Peter while he was fishing and told him, “Follow me, and I will make you fishers of men.” 
+          Peter immediately left his nets and followed Him, showing strong faith and obedience.
+        </p>
+      </div>
+
+      <!-- Personality -->
+      <div class="event">
+        <h2>⚡ Personality</h2>
+        <p>
+          Peter was bold, impulsive, and outspoken. He often acted quickly, sometimes without thinking, 
+          but his deep love for Jesus made him a strong and transformative leader.
+        </p>
+      </div>
+
+      <!-- Key Events -->
+      <div class="event">
+        <h2>🌟 Key Events</h2>
+        <ul>
+          <li>Walked on water toward Jesus (but began to sink due to doubt)</li>
+          <li>Declared Jesus as the Messiah, the Son of the living God</li>
+          <li>Denied Jesus three times before the crucifixion</li>
+          <li>Restored by Jesus after the resurrection</li>
+          <li>Preached powerfully on the day of Pentecost</li>
+        </ul>
+      </div>
+
+      <!-- Scripture -->
+      <div class="verse">
+        <h2>📖 Famous Scripture</h2>
+        <ul>
+          <li><b>Matthew 16:18</b> - “You are Peter, and on this rock I will build my church.”</li>
+          <li><b>Luke 22:61-62</b> - Peter wept after denying Jesus.</li>
+          <li><b>John 21:15-17</b> - Jesus restores Peter and tells him to feed His sheep.</li>
+        </ul>
+      </div>
+
+      <!-- Important Event -->
+      <div class="event">
+        <h2>⚡ Important Event</h2>
+        <p>
+          Peter’s transformation after denying Jesus is one of the most powerful moments in the Bible. 
+          From failure and fear, he became a bold preacher and leader of the early Church.
+        </p>
+      </div>
+
+      <!-- Lessons -->
+      <div class="event">
+        <h2>📘 Lessons from Peter</h2>
+        <ul>
+          <li>Failure is not the end—God can restore and use you</li>
+          <li>Faith requires trust, even when circumstances are uncertain</li>
+          <li>Leadership comes with growth and humility</li>
+          <li>Boldness for Christ can impact many lives</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="death-location-container">
+
+      <div class="death-info">
+        <h2>🪦 Death & Whereabouts</h2>
+        <p>
+          According to tradition, Peter was martyred in Rome under Emperor Nero. 
+          He was crucified upside down because he felt unworthy to die in the same manner as Jesus.
+        </p>
+      </div>
+
+      <div class="map-icon">
+        <a href="https://www.google.com/maps?q=St.+Peter's+Basilica,+Vatican+City" target="_blank">
+          <img src="/map.png" alt="Map Icon">
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+

@@ -1,0 +1,163 @@
+/* ===== GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #020617, #0a0f1f, #020617);
+  color: #e2e8f0;
+  line-height: 1.7;
+}
+
+/* ===== PAGE ===== */
+.daniel-page {
+  min-height: 100vh;
+}
+
+/* ===== HERO ===== */
+.hero-bg {
+  position: relative;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: url("/daniel.jpg") no-repeat center center/cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.78);
+  backdrop-filter: blur(3px);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  padding: 20px;
+  max-width: 800px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #ffffff;
+  text-shadow: 0 6px 25px rgba(0, 0, 0, 0.9);
+}
+
+.hero-content .subtitle {
+  margin-top: 12px;
+  color: #cbd5f5;
+  font-size: 1.1rem;
+}
+
+/* ===== CONTENT ===== */
+.content {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ===== SECTION ===== */
+.section {
+  margin: 30px 0;
+  padding: 28px;
+  border-radius: 16px;
+
+  background: rgba(2, 12, 32, 0.75);
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(234, 179, 8, 0.15);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+  transition: 0.3s ease;
+}
+
+.section:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+  border-color: rgba(234, 179, 8, 0.35);
+}
+
+.section h2 {
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+  color: #eab308; /* gold theme */
+}
+
+.section p {
+  color: #e2e8f0;
+}
+
+/* ===== HIGHLIGHT ===== */
+.section.highlight {
+  background: linear-gradient(
+    135deg,
+    rgba(234, 179, 8, 0.18),
+    rgba(250, 204, 21, 0.12)
+  );
+
+  border: 1px solid rgba(234, 179, 8, 0.5);
+
+  box-shadow:
+    0 0 25px rgba(234, 179, 8, 0.25),
+    0 0 50px rgba(250, 204, 21, 0.15);
+}
+
+/* Top glow */
+.section.highlight::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  border-radius: 16px 16px 0 0;
+  background: linear-gradient(90deg, #eab308, #facc15);
+}
+
+/* Highlight text readability fix */
+.section.highlight p,
+.section.highlight li {
+  color: #0f172a;
+  font-weight: 500;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-content .subtitle {
+    font-size: 0.95rem;
+  }
+
+  .section {
+    padding: 20px;
+  }
+}
+
+
+
+/* ===== BACK BUTTON ===== */
+.back-nav {
+  padding: 16px 20px;
+}
+
+.back-btn {
+  text-decoration: none;
+  color: #38bdf8;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  color: #a78bfa;
+  letter-spacing: 0.5px;
+}

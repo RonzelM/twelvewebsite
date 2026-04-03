@@ -1,0 +1,179 @@
+<app-nav></app-nav>
+<app-header></app-header>
+<section id="home" class="hero">
+<section id="jesus">
+<h2>Jesus Christ</h2>
+
+<div class="jesus-container">
+<img src="Jesus.jpg" alt="Jesus Christ">
+<div class="jesus-text">
+<p>
+Jesus Christ is the central figure of Christianity and the teacher who called the twelve disciples to follow Him. 
+Through His teachings, miracles, and acts of compassion, He spread the message of love, faith, forgiveness, and salvation. 
+Jesus guided His disciples, preparing them to continue spreading His teachings throughout the world.
+</p>
+
+<p>
+His ministry inspired millions of believers across generations. The twelve disciples were chosen to walk closely with Him, 
+learn from His teachings, and help carry forward His mission after His resurrection.
+</p>
+</div>
+</div>
+</section>
+
+<section id="disciples">
+<h2>The Twelve Disciples</h2>
+
+<div class="carousel">
+
+<a routerLink="/peter" class="disciple" (click)="scrollTop()">
+<img src="Peter.jpg" alt="Peter">
+<h3>Peter</h3>
+<p>Leader among the apostles and one of the closest followers of Jesus.</p>
+</a>
+
+<a routerLink="/andrew" class="disciple" (click)="scrollTop()">
+<img src="andrew.jpg" alt="Andrew">
+<h3>Andrew</h3>
+<p>The brother of Peter and one of the first disciples called by Jesus.</p>
+</a>
+
+<a routerLink="/james" class="disciple" (click)="scrollTop()">
+<img src="James.jpg" alt="James">
+<h3>James</h3>
+<p>Son of Zebedee and brother of John.</p>
+</a>
+
+<a routerLink="/john" class="disciple" (click)="scrollTop()">
+<img src="john.jpg" alt="John">
+<h3>John</h3>
+<p>Known as the beloved disciple.</p>
+</a>
+
+<a routerLink="/philip" class="disciple" (click)="scrollTop()">
+<img src="philip.jpg" alt="Philip">
+<h3>Philip</h3>
+<p>One of the earliest followers called by Jesus.</p>
+</a>
+
+<a routerLink="/bartholomew" class="disciple" (click)="scrollTop()">
+<img src="bartholomew.jpg" alt="Bartholomew">
+<h3>Bartholomew</h3>
+<p>Also known as Nathanael in some traditions.</p>
+</a>
+
+<a routerLink="/matthew" class="disciple" (click)="scrollTop()">
+<img src="matthew.jpg" alt="Matthew">
+<h3>Matthew</h3>
+<p>A former tax collector who became a disciple.</p>
+</a>
+
+<a routerLink="/thomas" class="disciple" (click)="scrollTop()">
+<img src="thomas.jpg" alt="Thomas">
+<h3>Thomas</h3>
+<p>Known for doubting the resurrection.</p>
+</a>
+
+<a routerLink="/Jamesless" class="disciple" (click)="scrollTop()">
+<img src="james2.jpg" alt="James Alphaeus">
+<h3>James (Alphaeus)</h3>
+<p>Often called James the Less.</p>
+</a>
+
+<a routerLink="/thaddeus" class="disciple" (click)="scrollTop()">
+<img src="thaddeus.jpg" alt="Thaddeus">
+<h3>Thaddeus</h3>
+<p>Also called Jude.</p>
+</a>
+
+<a routerLink="/simon" class="disciple" (click)="scrollTop()">
+<img src="simon.jpg" alt="Simon">
+<h3>Simon</h3>
+<p>Known as Simon the Zealot.</p>
+</a>
+
+<a routerLink="/judas" class="disciple" (click)="scrollTop()">
+<img src="judas.jpg" alt="Judas Iscariot">
+<h3>Judas Iscariot</h3>
+<p>The disciple who betrayed Jesus.</p>
+</a>
+
+
+<a routerLink="/matthias" class="disciple" (click)="scrollTop()">
+<img src="matthias.jpg" alt="Matthew">
+<h3>Matthias</h3>
+<p>Chosen Replacement Apostle</p>
+</a>
+
+</div>
+</section>
+<section id="events">
+  <h2>Events</h2>
+
+  <div class="events">
+
+    <!-- New Testament Events -->
+    <a routerLink="/lastsupper" class="events" (click)="scrollTop()">
+      <img src="lastsupper.jpg" alt="The Last Supper">
+    </a>
+
+    <a routerLink="/crucifixion" class="events" (click)="scrollTop()">
+      <img src="JesusCross.jpg" alt="Jesus on the Cross">
+    </a>
+
+     <a routerLink="/resurrection" class="events" (click)="scrollTop()">
+      <img src="jesusressurection.png" alt="Jesus Resurrection">
+    </a>
+
+    <!-- Old Testament Events -->
+
+    <a routerLink="/davidstory" class="events" (click)="scrollTop()">
+      <img src="david.jpg" alt="David and Goliath">
+    </a>
+
+    <a routerLink="/burningbush" class="events" (click)="scrollTop()">
+      <img src="moses.jpg" alt="Moses and the Burning Bush">
+    </a>
+
+    <a routerLink="/exodus" class="events" (click)="scrollTop()">
+      <img src="exodus.jpg" alt="The Exodus">
+    </a>
+
+    <a routerLink="/creation" class="events" (click)="scrollTop()">
+      <img src="creation.jpg" alt="Creation of the World">
+    </a>
+
+    <a routerLink="/noahsark" class="events" (click)="scrollTop()">
+      <img src="noahsark.jpg" alt="Noah's Ark">
+    </a>
+
+    <a routerLink="/lionsden" class="events" (click)="scrollTop()">
+      <img src="daniel.jpg" alt="Daniel in the Lions' Den">
+    </a>
+
+  </div>
+</section>
+
+
+<section id="video-recommendation" class="video-cta">
+
+  <h2>Video Recommendation</h2>
+
+  <p class="video-cta-text">
+    Explore Bible-based videos and series that bring the stories of Jesus and His disciples to life.
+  </p>
+
+  <a routerLink="/Videorecom" click="scrollTop()" fragment="video-page" class="video-btn">
+    Go to Video Library
+  </a>
+
+</section>
+
+<section id="disclaimer">
+  <p style="text-align: center; max-width: 900px; margin: 30px auto; font-size: 14px; color: #555;">
+    <b>📖Disclaimer</b> <br>
+    All information presented on this website is collected from reliable sources on the internet, and the scriptures are taken from the Bible. 
+    We encourage you to read the Bible for a deeper understanding and more detailed study of Jesus and His disciples. 
+    May this resource guide you in learning and reflection.
+  </p>
+</section>

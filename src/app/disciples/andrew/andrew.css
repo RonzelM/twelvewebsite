@@ -1,0 +1,262 @@
+/* Google Font */
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #2c3e50, #4e73a6);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 3em;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.3em;
+  color: #f1c40f;
+  font-weight: 500;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  background: #4e73a6;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #2c3e50;
+}
+
+.disciple-page {
+  display: flex;
+  justify-content: center;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.disciple-card {
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+  overflow: hidden;
+  max-width: 1000px;
+  width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.disciple-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+}
+
+.disciple-card img {
+  width: 100%;
+  object-fit: cover;
+  height: auto;
+  object-position: 30% 0;
+  transition: transform 0.4s ease;
+}
+
+.disciple-card:hover img {
+  transform: scale(1.03);
+}
+
+.disciple-content {
+  display: flex;
+  gap: 40px;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.verse, .event {
+  flex: 1;
+  min-width: 300px;
+  background: #f1f5f9;
+  border-radius: 15px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.verse:hover, .event:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.verse h2, .event h2 {
+  color: #2c3e50;
+  font-size: 1.5em;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.verse ul {
+  padding-left: 20px;
+}
+
+.verse li {
+  margin-bottom: 10px;
+}
+
+.verse p, .event p {
+  line-height: 1.6;
+  font-size: 1em;
+  color: #555;
+}
+/* Container for Death info + Map Icon */
+.death-location-container {
+  display: flex;
+  align-items: flex-start; /* align top */
+  gap: 20px;               /* space between text and icon */
+  margin: 20px 30px 30px 30px;
+  flex-wrap: wrap;         /* responsive wrap */
+}
+
+/* Map Icon */
+.map-icon {
+  flex-shrink: 0;          /* prevent shrinking */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.map-icon img {
+  width: 50px;             /* balanced size */
+  height: 50px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px;     /* optional rounded corners */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.map-icon img:hover {
+  transform: scale(1.2);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Make responsive on small screens */
+@media (max-width: 600px) {
+  .death-location-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .map-icon img {
+    margin-top: 15px;
+  }
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background: #2c3e50;
+  color: white;
+  margin-top: 50px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .disciple-content {
+    flex-direction: column;
+  }
+}
+
+ul{
+  word-spacing: 10%;
+}
+
+/* ... existing disciple styles ... */
+
+.clickable-image {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.clickable-image:hover {
+  transform: scale(1.03);
+}
+
+/* Lightbox */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  padding: 0;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox-content {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 15px;
+  box-shadow: 0 10px 50px rgba(0,0,0,0.5);
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close:hover {
+  color: #f1c40f;
+}
+
+
+.events a {
+  display: inline-block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.events a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.events img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+

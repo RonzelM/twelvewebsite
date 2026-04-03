@@ -1,0 +1,254 @@
+/* ===== MAIN LAYOUT ===== */
+.bg {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, #0f172a, #020617);
+  overflow: hidden;
+  position: relative;
+  padding: 40px;
+}
+
+/* Moving glow */
+.bg::before {
+  content: "";
+  position: absolute;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(78,115,166,0.3), transparent);
+  animation: moveGlow 10s infinite alternate;
+}
+
+@keyframes moveGlow {
+  from { transform: translate(-200px, -200px); }
+  to { transform: translate(200px, 200px); }
+}
+
+/* ===== CONTAINER ===== */
+.profile-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  width: 100%;
+  color: white;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== LEFT SIDE (TEXT) ===== */
+.profile-left {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.profile-left h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.profile-left h1 span {
+  background: linear-gradient(135deg, #4e73a6, #ffdd57);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.profile-left p {
+  opacity: 0.8;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* INFO */
+.info p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
+/* SOCIAL LINKS */
+.social-links a {
+  display: inline-block;
+  margin-right: 10px;
+  margin-top: 10px;
+  padding: 10px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.85rem;
+
+  color: white;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: linear-gradient(135deg, #4e73a6, #ffdd57);
+  color: #020617;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 20px rgba(255,221,87,0.5);
+}
+
+/* ===== RIGHT SIDE (IMAGE) ===== */
+.profile-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  perspective: 1000px;
+}
+
+/* Glow behind YOU */
+.profile-right::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(78,115,166,0.3), transparent 70%);
+  filter: blur(60px);
+  z-index: 0;
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+/* ===== AVATAR (FIXED - NO CIRCLE) ===== */
+.avatar-wrapper {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  padding: 10px;
+  animation: float 4s ease-in-out infinite;
+  transition: transform 0.4s ease;
+}
+
+/* YOUR IMAGE (keeps real shape) */
+.avatar-wrapper img {
+  width: 450px;
+  height: auto;
+  display: block;
+
+  /* Glow follows body */
+  filter: drop-shadow(0 0 20px rgba(78,115,166,0.7))
+          drop-shadow(0 0 40px rgba(255,221,87,0.4));
+
+  transition: 0.4s ease;
+}
+
+/* HOVER EFFECT */
+.profile-right:hover .avatar-wrapper {
+  transform: translateY(-10px) scale(1.05) rotateY(8deg);
+}
+
+.profile-right:hover img {
+  filter: drop-shadow(0 0 30px rgba(78,115,166,1))
+          drop-shadow(0 0 60px rgba(255,221,87,0.7));
+}
+
+/* Hologram scan */
+.avatar-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 330px;
+  background: linear-gradient(
+    transparent 40%,
+    rgba(255,255,255,0.1) 50%,
+    transparent 60%
+  );
+  animation: scan 3s linear infinite;
+  pointer-events: none;
+}
+
+/* Animations */
+@keyframes pulseGlow {
+  0%, 100% { transform: scale(1); opacity: 0.5; }
+  50% { transform: scale(1.2); opacity: 1; }
+}
+
+@keyframes scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* ===== SKILLS ===== */
+.skills {
+  margin-top: 20px;
+}
+
+.skill {
+  margin-bottom: 10px;
+}
+
+.bar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  animation: loadBar 2s forwards;
+}
+
+.fill.html { width: 90%; background: #ff7f50; }
+.fill.css { width: 85%; background: #4e73a6; }
+.fill.angular { width: 75%; background: #dd0031; }
+
+@keyframes loadBar {
+  from { width: 0; }
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+  .profile-container {
+    flex-direction: column-reverse; /* image on top */
+    text-align: center;
+  }
+
+  .profile-left {
+    padding-right: 0;
+  }
+
+  .profile-left h1 {
+    font-size: 1.8rem;
+  }
+
+  .profile-left p {
+    font-size: 0.9rem;
+  }
+
+  .info {
+    text-align: center;
+  }
+
+  .social-links a {
+    margin: 5px;
+  }
+
+  /* IMAGE scaling */
+  .avatar-wrapper img {
+    width: 200px;
+  }
+
+  /* adjust glow size */
+  .profile-right::before {
+    width: 220px;
+    height: 350px;
+  }
+
+  /* spacing */
+  .profile-right {
+    margin-bottom: 20px;
+  }
+}

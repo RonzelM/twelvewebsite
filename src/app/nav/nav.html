@@ -1,0 +1,28 @@
+<nav class="navbar">
+  <div class="logo">
+    <a routerLink="/home" (click)="scrollTop()" style="font-weight: bold;">The Twelve</a>
+  </div>
+
+  <!-- Hamburger Button -->
+  <div class="hamburger" (click)="toggleMenu()">
+    ☰
+  </div>
+
+  <!-- Navigation Links -->
+  <div class="nav-links" [class.active]="menuOpen">
+    <a routerLink="/home" (click)="closeMenu(); scrollTop()">Home</a>
+    <a routerLink="/about" (click)="closeMenu(); scrollTop()">About Us</a>
+    <a routerLink="/home" fragment="disciples" (click)="closeMenu(); scrollTop()">Disciples</a>
+    <a routerLink="/home" fragment="events" (click)="closeMenu(); scrollTop()">Events</a>
+    <a routerLink="/home" fragment="video-recommendation" (click)="closeMenu(); scrollTop()">Video</a>
+
+    <!-- 🔹 Login / Logout -->
+    <div class="loginbtn">
+      <!-- Show Login if not logged in -->
+      <a *ngIf="!isLoggedIn" routerLink="/login" (click)="closeMenu()">Login</a>
+
+      <!-- Show Logout if logged in -->
+      <a *ngIf="isLoggedIn" (click)="logout(); closeMenu()">Logout</a>
+    </div>
+  </div>
+</nav>

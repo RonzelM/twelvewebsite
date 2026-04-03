@@ -1,0 +1,209 @@
+
+/* ===== MAIN ===== */
+.resurrection {
+  background: linear-gradient(180deg, #f8fafc, #e0f2fe);
+  color: #0f172a;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===== HERO BACKGROUND ===== */
+.hero-bg {
+  height: 75vh;
+
+  background:
+    linear-gradient(rgba(255,255,255,0.6), rgba(224,242,254,0.9)),
+    url('/resurrection.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  padding: 20px;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* FLOATING LIGHT EFFECT */
+.hero-bg::after {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.4) 0%, transparent 60%);
+  animation: floatLight 10s infinite linear;
+}
+
+/* HERO TEXT */
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+
+  background: linear-gradient(135deg, #2563eb, #22c55e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  letter-spacing: 1px;
+
+  animation: fadeInDown 1s ease;
+}
+
+.hero-overlay p {
+  font-style: italic;
+  opacity: 0.8;
+  font-size: 1.1rem;
+
+  animation: fadeInUp 1.2s ease;
+}
+
+/* ===== CONTENT ===== */
+.resurrection-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+/* BLOCKS */
+.resurrection-block {
+  margin-bottom: 40px;
+  padding: 25px;
+
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(6px);
+
+  border-left: 4px solid #38bdf8;
+  border-radius: 10px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+
+  transition: all 0.3s ease;
+
+  opacity: 0;
+  transform: translateY(20px);
+
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* DELAY EFFECT FOR SECTIONS */
+.resurrection-block:nth-child(1) { animation-delay: 0.2s; }
+.resurrection-block:nth-child(2) { animation-delay: 0.4s; }
+.resurrection-block:nth-child(3) { animation-delay: 0.6s; }
+.resurrection-block:nth-child(4) { animation-delay: 0.8s; }
+
+/* HOVER INTERACTION */
+.resurrection-block:hover {
+  transform: translateY(-5px) scale(1.01);
+  border-left: 4px solid #22c55e;
+  box-shadow: 0 12px 30px rgba(34,197,94,0.2);
+}
+
+/* HIGHLIGHT BLOCK */
+.resurrection-block.highlight {
+  border-left: 4px solid #22c55e;
+  background: rgba(34,197,94,0.08);
+}
+
+/* HEADINGS */
+.resurrection-block h2 {
+  margin-bottom: 10px;
+  color: #2563eb;
+}
+
+/* LISTS */
+.resurrection-block ul {
+  padding-left: 20px;
+}
+
+.resurrection-block li {
+  margin-bottom: 6px;
+}
+
+/* BACK BUTTON */
+.back-nav {
+  padding: 20px;
+}
+
+.back-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.back-btn:hover {
+  background: #2563eb;
+  color: #fff;
+  transform: translateX(-3px);
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatLight {
+  0% {
+    transform: translate(-20%, -20%) rotate(0deg);
+  }
+  100% {
+    transform: translate(20%, 20%) rotate(360deg);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero-overlay h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-overlay p {
+    font-size: 1rem;
+  }
+
+  .resurrection-content {
+    padding: 40px 15px;
+  }
+
+  .resurrection-block {
+    padding: 18px;
+  }
+}

@@ -1,0 +1,207 @@
+
+/* ===== GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #020617, #0f172a);
+  color: #e2e8f0;
+  line-height: 1.7;
+}
+
+/* ===== PAGE WRAPPER ===== */
+.moses-page {
+  min-height: 100vh;
+}
+
+/* ===== BACK NAV ===== */
+.back-nav {
+  padding: 16px 24px;
+}
+
+.back-btn {
+  text-decoration: none;
+  color: #f59e0b;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.back-btn:hover {
+  color: #f97316;
+  letter-spacing: 0.5px;
+}
+
+
+/* ===== HERO BACKGROUND ===== */
+.hero-bg {
+  position: relative;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: url("/moses.jpg") no-repeat center center/cover;
+}
+
+/* Dark overlay for readability */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.7);
+  backdrop-filter: blur(2px);
+}
+
+/* Content on top */
+.hero-content {
+  position: relative;
+  text-align: center;
+  padding: 20px;
+  max-width: 800px;
+}
+
+/* Title */
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #ffffff;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.8);
+}
+
+/* Subtitle */
+.hero-content .subtitle {
+  margin-top: 12px;
+  color: #e2e8f0;
+  font-size: 1.1rem;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.7);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-bg {
+    height: 50vh;
+  }
+}
+
+.subtitle {
+  margin-top: 14px;
+  color: #94a3b8;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1.05rem;
+}
+
+/* ===== CONTENT WRAPPER ===== */
+.content {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ===== SECTION BLOCKS ===== */
+.section {
+  margin: 30px 0;
+  padding: 28px;
+
+  border-radius: 16px;
+
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(148, 163, 184, 0.15);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover effect */
+.section:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+  border-color: rgba(148, 163, 184, 0.3);
+}
+
+/* Section title */
+.section h2 {
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+  color: #f59e0b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Paragraph text */
+.section p {
+  color: #e2e8f0;
+  font-size: 1rem;
+}
+
+/* Lists */
+.section ul {
+  margin-top: 12px;
+  padding-left: 20px;
+}
+
+.section li {
+  margin-bottom: 8px;
+}
+
+.section.highlight p {
+  color: #000000; /* black text for better visibility */
+}
+
+.section.highlight li {
+  color: #000000;
+}
+
+/* ===== HIGHLIGHT SECTION (Burning Bush Effect) ===== */
+.section.highlight {
+  border: 1px solid rgba(245, 158, 11, 0.6);
+  background: linear-gradient(
+    135deg,
+    rgba(245, 158, 11, 0.08),
+    rgba(239, 68, 68, 0.08)
+  );
+
+  box-shadow:
+    0 0 20px rgba(245, 158, 11, 0.2),
+    0 0 40px rgba(239, 68, 68, 0.1);
+}
+
+/* Subtle glowing top bar for highlight */
+.section.highlight::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  border-radius: 16px 16px 0 0;
+  background: linear-gradient(90deg, #f59e0b, #ef4444);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero-slide h1 {
+    font-size: 2.2rem;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+  }
+
+  .section {
+    padding: 20px;
+  }
+}

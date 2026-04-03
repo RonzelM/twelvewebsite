@@ -1,0 +1,84 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(44, 62, 80);
+  padding: 15px 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo a {
+  color: #fff;
+  font-size: 30px;
+  text-decoration: none;
+}
+
+/* Nav Links (Desktop) */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+  font-size: 19px;
+}
+
+.nav-links a:hover {
+  color: #00d4ff;
+}
+
+/* Login Button */
+.loginbtn:hover {
+  cursor: pointer;
+  padding: 6px 12px;
+  background: rgb(0, 15, 65);
+  border-radius: 5px;
+  color: #000;
+  transition: 1s;
+}
+
+
+
+
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  font-size: 26px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: rgba(44, 62, 80, 0.98);
+    flex-direction: column;
+    width: 200px;
+    padding: 20px;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 10px 0;
+  }
+}

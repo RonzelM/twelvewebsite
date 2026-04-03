@@ -1,0 +1,83 @@
+/* HEADER */
+header {
+  height: 45vh; /* smaller instead of full screen */
+  min-height: 250px;
+  background: linear-gradient(135deg, #2c3e50, #4e73a6);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  position: relative;
+  padding: 20px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  overflow: hidden;
+}
+
+/* SUBTLE ANIMATED BACKGROUND */
+header::before {
+  content: '';
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  background: radial-gradient(circle, rgba(255,255,255,0.06) 10%, transparent 10%);
+  background-size: 50px 50px;
+  animation: moveBg 30s linear infinite;
+  z-index: 0;
+}
+
+@keyframes moveBg {
+  from { transform: translate(0, 0); }
+  to { transform: translate(-80px, -80px); }
+}
+
+/* TITLE */
+header h1 {
+  font-size: 70px; /* smaller */
+  margin: 0;
+  font-family: 'MyFont', sans-serif;
+  z-index: 1;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+header h1:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+/* SUBTITLE */
+header p {
+  font-size: 1rem;
+  margin-top: 8px;
+  opacity: 0.85;
+  z-index: 1;
+  max-width: 500px;
+  transition: all 0.3s ease;
+}
+
+/* SUBTLE HOVER */
+header p:hover {
+  opacity: 1;
+}
+
+/* SOFT FADE-IN */
+header h1,
+header p {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+header h1 { animation-delay: 0.2s; }
+header p { animation-delay: 0.4s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

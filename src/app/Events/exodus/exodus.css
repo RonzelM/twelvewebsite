@@ -1,0 +1,204 @@
+/* ===== GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', Arial, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #020617, #020b1f, #0b1e3a);
+  color: #e2e8f0;
+  line-height: 1.7;
+}
+
+/* ===== PAGE WRAPPER ===== */
+.moses-page {
+  min-height: 100vh;
+}
+
+/* ===== BACK NAV ===== */
+.back-nav {
+  padding: 16px 24px;
+}
+
+.back-btn {
+  text-decoration: none;
+  color: #60a5fa;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.back-btn:hover {
+  color: #3b82f6;
+  letter-spacing: 0.5px;
+}
+
+/* ===== HERO BACKGROUND ===== */
+.hero-bg {
+  position: relative;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: url("/exodus.jpg") no-repeat center center/cover;
+}
+
+/* ===== HERO OVERLAY ===== */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.8);
+  backdrop-filter: blur(3px);
+}
+
+/* ===== HERO CONTENT ===== */
+.hero-content {
+  position: relative;
+  text-align: center;
+  padding: 20px;
+  max-width: 800px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #ffffff;
+  text-shadow: 0 6px 25px rgba(0, 0, 0, 0.9);
+}
+
+.hero-content .subtitle {
+  margin-top: 12px;
+  color: #e2e8f0;
+  font-size: 1.1rem;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+/* ===== RESPONSIVE HERO ===== */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-bg {
+    height: 50vh;
+  }
+}
+
+/* ===== SUBTITLE GLOBAL ===== */
+.subtitle {
+  margin-top: 14px;
+  color: #94a3b8;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1.05rem;
+}
+
+/* ===== CONTENT WRAPPER ===== */
+.content {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ===== SECTION BLOCKS ===== */
+.section {
+  margin: 30px 0;
+  padding: 28px;
+
+  border-radius: 16px;
+
+  background: rgba(2, 12, 32, 0.7);
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(59, 130, 246, 0.15);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover effect */
+.section:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7),
+              0 0 25px rgba(59, 130, 246, 0.15);
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+/* Section title */
+.section h2 {
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+  color: #60a5fa;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Paragraph text */
+.section p {
+  color: #e2e8f0;
+  font-size: 1rem;
+}
+
+/* Lists */
+.section ul {
+  margin-top: 12px;
+  padding-left: 20px;
+}
+
+.section li {
+  margin-bottom: 8px;
+}
+
+/* ===== HIGHLIGHT SECTION ===== */
+.section.highlight {
+  border: 1px solid rgba(59, 130, 246, 0.5);
+  background: linear-gradient(
+    135deg,
+    rgba(59, 130, 246, 0.08),
+    rgba(14, 165, 233, 0.06)
+  );
+
+  box-shadow:
+    0 0 25px rgba(59, 130, 246, 0.2),
+    0 0 50px rgba(14, 165, 233, 0.1);
+}
+
+/* Highlight top bar */
+.section.highlight::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  border-radius: 16px 16px 0 0;
+  background: linear-gradient(90deg, #3b82f6, #0ea5e9);
+}
+
+/* Highlight text readability */
+.section.highlight p,
+.section.highlight li {
+  color: #0f172a; /* dark text for strong contrast */
+  font-weight: 500;
+}
+
+/* ===== RESPONSIVE CONTENT ===== */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+  }
+
+  .section {
+    padding: 20px;
+  }
+}
